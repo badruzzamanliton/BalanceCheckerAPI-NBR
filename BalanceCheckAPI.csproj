@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>BalanceCheckAPI</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Oracle Database -->
+    <!--<PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.4.0" />-->
+
+	  <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="12.2.1100" />
+	  <None Update="sqlnet.ora">
+		  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+
+    <!-- JWT Authentication -->
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="7.3.1" />
+
+    <!-- Swagger / OpenAPI -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="6.6.2" />
+
+    <!-- Logging & Config -->
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.1" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="5.0.1" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+  </ItemGroup>
+</Project>

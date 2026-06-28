@@ -1,0 +1,44 @@
+# =============================================================================
+#  sqlnet.ora – Oracle Net Services Configuration
+#  Place this file in the same folder as your .csproj  OR
+#  set TNS_ADMIN environment variable to point to this file's directory.
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Authentication Protocol Version
+# ---------------------------------------------------------------------------
+# Allows the client to connect to older Oracle servers (11g, 12c, 18c, 19c).
+# Value 8 = most permissive (accepts all versions).
+# Increase to 11 or 12 if your server is 12c+ and you want stronger auth.
+SQLNET.ALLOWED_LOGON_VERSION_CLIENT = 8
+SQLNET.ALLOWED_LOGON_VERSION_SERVER = 8
+
+# ---------------------------------------------------------------------------
+# Authentication Services
+# Disables OS-level auth (NTS on Windows / IDENT on Linux).
+# Required when connecting with a DB username/password.
+# ---------------------------------------------------------------------------
+SQLNET.AUTHENTICATION_SERVICES = (NONE)
+
+# ---------------------------------------------------------------------------
+# Encryption (optional – uncomment to enable TLS encryption in transit)
+# ---------------------------------------------------------------------------
+# SQLNET.ENCRYPTION_CLIENT    = REQUESTED
+# SQLNET.ENCRYPTION_TYPES_CLIENT = (AES256, AES192, AES128)
+# SQLNET.CRYPTO_CHECKSUM_CLIENT = REQUESTED
+# SQLNET.CRYPTO_CHECKSUM_TYPES_CLIENT = (SHA256)
+
+# ---------------------------------------------------------------------------
+# Network Timeouts (milliseconds)
+# ---------------------------------------------------------------------------
+# Abort idle connections after 60 seconds of no response
+SQLNET.OUTBOUND_CONNECT_TIMEOUT = 60
+SQLNET.RECV_TIMEOUT = 60
+SQLNET.SEND_TIMEOUT = 60
+
+# ---------------------------------------------------------------------------
+# Tracing (uncomment only for debugging – generates large log files)
+# ---------------------------------------------------------------------------
+# TRACE_LEVEL_CLIENT  = SUPPORT
+# TRACE_DIRECTORY_CLIENT = C:\oracle\trace
+# LOG_DIRECTORY_CLIENT   = C:\oracle\log
