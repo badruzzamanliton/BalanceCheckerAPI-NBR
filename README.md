@@ -146,28 +146,24 @@ POST /api/v1/balance/check
 // Request
 {
   "swiftCode": "MODHBDDH",
-  "branchId": "0001",
-  "accountNumber": "1234567890",
-  "fromDate": "2024-01-01",
-  "toDate": "2024-06-30"
+  "accountNumber": "110312200000351"
 }
 
 // Response 200
 {
-  "statusCode": 200,
-  "success": true,
-  "message": "Available balance retrieved successfully.",
-  "data": {
-    "swiftCode": "MODHBDDH",
-    "branchId": "0001",
-    "accountNumber": "1234567890",
-    "fromDate": "2024-01-01T00:00:00Z",
-    "toDate": "2024-06-30T00:00:00Z",
-    "availableBalance": 125000.00,
-    "currency": "BDT",
-    "accountStatus": "ACTIVE",
-    "retrievedAt": "2024-06-04T10:05:32Z"
-  }
+    "statusCode": 200,
+    "success": true,
+    "message": "Available balance retrieved successfully.",
+    "data": {
+        "swiftCode": "MODHBDDH",
+        "accountNumber": "110312200000351",
+        "availableBalance": 46782.83,
+        "currency": "BDT",
+        "accountStatus": "REGULAR",
+        "retrievedAt": "2026-06-28T19:20:52.4917954Z"
+    },
+    "errors": [],
+    "timestamp": "2026-06-28T19:20:52.4961106Z"
 }
 ```
 
