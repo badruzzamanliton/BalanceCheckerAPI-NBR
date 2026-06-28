@@ -75,11 +75,6 @@ public class BalanceRepository : IBalanceRepository
                 Direction = System.Data.ParameterDirection.ReturnValue
             };
             cmd.Parameters.Add(cursorParam);
-
-            //cmd.Parameters.Add(new OracleParameter("p_branch_id", OracleDbType.Varchar2)
-            //{
-            //    Value = branchId.Trim()
-            //});
             cmd.Parameters.Add(new OracleParameter("p_account_number", OracleDbType.Varchar2)
             {
                 Value = accountNumber.Trim()
@@ -94,7 +89,6 @@ public class BalanceRepository : IBalanceRepository
                 var data = new BalanceData
                 {
                     SwiftCode        = swiftCode,
-                    //BranchId         = branchId,
                     AccountNumber    = accountNumber,
                     AvailableBalance = reader.IsDBNull(reader.GetOrdinal("AVAILABLE_BALANCE"))
                                         ? 0m

@@ -41,25 +41,9 @@ public class BalanceCheckRequest
     [JsonPropertyName("swiftCode")]
     public string SwiftCode { get; set; } = string.Empty;
 
-    /// <summary>Branch ID of the account holding branch</summary>
-    //[Required]
-    //[JsonPropertyName("branchId")]
-    //public string BranchId { get; set; } = string.Empty;
-
-    /// <summary>Account number to check balance for</summary>
     [Required]
     [JsonPropertyName("accountNumber")]
     public string AccountNumber { get; set; } = string.Empty;
-
-    ///// <summary>Statement from date (yyyy-MM-dd)</summary>
-    //[Required]
-    //[JsonPropertyName("fromDate")]
-    //public DateTime FromDate { get; set; }
-
-    ///// <summary>Statement to date (yyyy-MM-dd)</summary>
-    //[Required]
-    //[JsonPropertyName("toDate")]
-    //public DateTime ToDate { get; set; }
 }
 
 public class BalanceCheckResponse

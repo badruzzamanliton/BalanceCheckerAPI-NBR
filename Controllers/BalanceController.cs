@@ -36,8 +36,7 @@ public class BalanceController : ControllerBase
     /// ```json
     /// {
     ///   "swiftCode": "MODHBDDH",
-    ///   "branchId": "0001",
-    ///   "accountNumber": "1234567890"
+    ///   "accountNumber": "00011234567890"
     /// }
     /// ```
     /// </remarks>
